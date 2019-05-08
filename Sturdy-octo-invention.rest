@@ -1,0 +1,1 @@
+The project will contain multiple parts icluding designing an octopus and making it move around and make it eat fish and other types of sea life that it does eat. We will need progammers and designers.
